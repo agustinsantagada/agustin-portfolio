@@ -1,0 +1,20 @@
+# Search engines and AI assistants are welcome: they help people find this portfolio.
+User-agent: *
+Allow: /
+
+# SEO-tool and scraper crawlers: they bring no visitors, only bandwidth use.
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: PetalBot
+User-agent: Bytespider
+User-agent: DataForSeoBot
+User-agent: Barkrowler
+User-agent: serpstatbot
+User-agent: SeekportBot
+User-agent: ImagesiftBot
+Disallow: /
+
+Sitemap: https://www.agustinsantagada.com/sitemap.xml
